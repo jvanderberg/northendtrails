@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#2f6b3a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="North End Trails" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="vendor/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>North End Trails</title>
+</head>
+<body>
+  <header id="topbar">
+    <div class="title">
+      <span class="leaf">🍃</span>
+      <div>
+        <h1>North End Trails</h1>
+        <p id="subtitle">Palisades Park &middot; sign guide</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- MAP TAB -->
+    <section id="map-tab" class="tab active">
+      <div id="map"></div>
+      <button id="locate-btn" title="Show my location" aria-label="Show my location">◎</button>
+      <div id="map-legend"></div>
+    </section>
+
+    <!-- LIST TAB -->
+    <section id="list-tab" class="tab">
+      <div id="list-search-wrap">
+        <input id="search" type="search" placeholder="Search signs, trails, notes…" autocomplete="off" />
+      </div>
+      <div id="sign-list"></div>
+    </section>
+  </main>
+
+  <nav id="tabbar">
+    <button class="tabbtn active" data-tab="map-tab">
+      <span class="ico">🗺️</span><span>Map</span>
+    </button>
+    <button class="tabbtn" data-tab="list-tab">
+      <span class="ico">📋</span><span>Signs</span>
+    </button>
+  </nav>
+
+  <script src="vendor/leaflet.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
